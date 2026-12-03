@@ -1,8 +1,16 @@
-
 pipeline {
     agent any
 
-   
+    tools {
+        maven 'Maven3'
+        // jdk 'JDK17' // Uncomment and match your Jenkins JDK tool name if needed
+    }
+
+    environment {
+        MAVEN_HOME = "${tool 'Maven3'}"
+        PATH = "${MAVEN_HOME}\\bin;${env.PATH}"
+    }
+
     stages {
 
         stage('Git Checkout') {
