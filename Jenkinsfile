@@ -1,13 +1,13 @@
 pipeline {
     agent any
 
-tools {
+    tools {
         maven 'maven3'
         jdk 'jdk'
     }
 
     environment {
-        MAVEN_HOME = "${tool 'Maven3'}"
+        MAVEN_HOME = "${tool 'maven3'}"
         PATH = "${MAVEN_HOME}\\bin;${env.PATH}"
     }
 
