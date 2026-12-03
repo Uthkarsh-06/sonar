@@ -3,7 +3,7 @@ pipeline {
 
     tools {
         maven 'Maven3'
-        // jdk 'JDK17' // Uncomment and match your Jenkins JDK tool name if needed
+         jdk 'JDK17' 
     }
 
     environment {
