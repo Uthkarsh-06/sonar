@@ -23,6 +23,7 @@ public class Calculator {
 
     public static void main(String[] args) {
         Calculator calculator = new Calculator();
+        int x
 
         System.out.println("Simple Calculator");
         System.out.println("Addition: " + calculator.add(10, 5));
