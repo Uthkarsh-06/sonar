@@ -1,9 +1,9 @@
 pipeline {
     agent any
 
-    tools {
-        maven 'Maven3'
-         jdk 'JDK17' 
+tools {
+        maven 'maven3'
+        jdk 'jdk'
     }
 
     environment {
