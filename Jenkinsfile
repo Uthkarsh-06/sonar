@@ -2,6 +2,8 @@ pipeline {
     agent any
 
     environment {
+        JAVA_HOME = 'C:\\Program Files\\Java\\jdk-17'
+        PATH = "C:\\Program Files\\Apache\\Maven\\apache-maven-3.9.11\\bin;${env.PATH}"
         DOCKER_IMAGE = 'uthkarh12/jenkins-java-app'
         DOCKER_CREDENTIALS = 'dockerhub-credentials'
     }
